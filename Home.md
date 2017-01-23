@@ -9,7 +9,7 @@ This course is from MIT Open Course ware
 https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-00sc-introduction-to-computer-science-and-programming-spring-2011/index.html
 
 _____________________________________________
-## ### **SYLLABUS**
+## **SYLLABUS**
 
 # **UNIT 1**   
 INTRODUCTION TO 6.00    
