@@ -21,7 +21,7 @@ DEBUGGING
 EFFICIENCY AND ORDER OF GROWTH           
 MEMORY AND SEARCH METHODS          
 QUIZ 1         
-
+_____________________________________________
  
 **UNIT 2**      
 HASHING AND CLASSES
@@ -35,7 +35,7 @@ CURVE FITTING
 OPTIMIZATION PROBLEMS AND ALGORITHMS        
 MORE OPTIMIZATION AND CLUSTERING          
 QUIZ 2         
-
+_____________________________________________
 
 **UNIT 3**   
 MORE CLUSTERING                        
@@ -46,4 +46,4 @@ AVOIDING STATISTICAL FALLACIES
 QUEUING NETWORK MODELS               
 WHAT DO COMPUTER SCIENTISTS DO?            
 FINAL EXAM         
-
+_____________________________________________
