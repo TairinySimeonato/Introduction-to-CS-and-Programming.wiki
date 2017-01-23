@@ -1,10 +1,16 @@
 **Welcome to the Introduction-to-CS-and-Programming wiki!**
 
+
+
 This course is from MIT Open Course ware
 
-https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-00sc-introduction-to-computer-science-and-programming-spring-2011/index.htm
 
-**UNIT 1**  
+
+https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-00sc-introduction-to-computer-science-and-programming-spring-2011/index.html
+
+
+
+_**UNIT 1**_  
 INTRODUCTION TO 6.00    
 CORE ELEMENTS OF A PROGRAM    
 PROBLEM SOLVING    
@@ -15,8 +21,9 @@ DEBUGGING
 EFFICIENCY AND ORDER OF GROWTH           
 MEMORY AND SEARCH METHODS          
 QUIZ 1         
+
  
-**UNIT 2**      
+_**UNIT 2** _     
 HASHING AND CLASSES
 OOP AND INHERITANCE]   
 INTRODUCTION TO SIMULATION AND RANDOM WALKS  
@@ -29,7 +36,8 @@ OPTIMIZATION PROBLEMS AND ALGORITHMS
 MORE OPTIMIZATION AND CLUSTERING          
 QUIZ 2         
 
-**UNIT 3**
+
+_**UNIT 3**     _
 MORE CLUSTERING                        
 USING GRAPHS TO MODEL PROBLEMS, PART 1                 
 USING GRAPHS TO MODEL PROBLEMS, PART 2                     
