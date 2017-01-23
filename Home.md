@@ -10,7 +10,7 @@ https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-00sc-i
 
 
 
-__**UNIT 1**_ _ 
+**UNIT 1**   
 INTRODUCTION TO 6.00    
 CORE ELEMENTS OF A PROGRAM    
 PROBLEM SOLVING    
@@ -23,7 +23,7 @@ MEMORY AND SEARCH METHODS
 QUIZ 1         
 
  
-_**UNIT 2** _     
+**UNIT 2**      
 HASHING AND CLASSES
 OOP AND INHERITANCE]   
 INTRODUCTION TO SIMULATION AND RANDOM WALKS  
@@ -37,7 +37,7 @@ MORE OPTIMIZATION AND CLUSTERING
 QUIZ 2         
 
 
-__**UNIT 3**     __
+**UNIT 3**   
 MORE CLUSTERING                        
 USING GRAPHS TO MODEL PROBLEMS, PART 1                 
 USING GRAPHS TO MODEL PROBLEMS, PART 2                     
