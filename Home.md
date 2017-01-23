@@ -10,7 +10,7 @@ https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-00sc-i
 
 
 
-_**UNIT 1**_  
+__**UNIT 1**_ _ 
 INTRODUCTION TO 6.00    
 CORE ELEMENTS OF A PROGRAM    
 PROBLEM SOLVING    
@@ -37,7 +37,7 @@ MORE OPTIMIZATION AND CLUSTERING
 QUIZ 2         
 
 
-_**UNIT 3**     _
+__**UNIT 3**     __
 MORE CLUSTERING                        
 USING GRAPHS TO MODEL PROBLEMS, PART 1                 
 USING GRAPHS TO MODEL PROBLEMS, PART 2                     
